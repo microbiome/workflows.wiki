@@ -17,15 +17,20 @@ Present: Tuomas, Johannes, Philippine, Edoardo
 4. Continuation
     - Set of workflows for different datasets
         - Focus more on practical workflows
+        - [Bioconductor Workflow for Microbiome Data Analysis: from raw reads to community analyses](https://f1000research.com/articles/5-1492)
     - Review of different metagenomic + metabolomic integration methods
         - The workflows can later be extended so that they include different statistical method (review and benchmarking)
         - The "upstream" workflows would be nice bonus and "must-to-have", but the focus would be more on comparing different statistical methods
+        - [Multitable Methods for Microbiome Data Integration](https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2019.00627/full)
 5. Next steps
     - Sub-channel (to mia channel in Zulip?)
     - Find usable dataset
+    - We should have clear **publication plan**!
+        - Publications important for academic work
+        - We might end up spending lots of time and effort for low impact GH repo
 6. Next meeting
-    - Might be better to agree with date already so that we have good momentum.
-    - Every ~ 2 weeks?
+    - ~~Might be better to agree with date already so that we have good momentum.~~
+    - ~~Every ~ 2 weeks?~~
 
 ## Notes:
 
