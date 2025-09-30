@@ -34,9 +34,24 @@ Present: Tuomas, Johannes, Philippine, Vilhelm, Eliana
 
 ## Notes:
 
-1.
-2.
-3.
-4.
-5.
-6.
+1. Data
+    - Untargeted mass spectrometry ("standard")
+    - HoloFood?
+    - Identify dataset
+    - ENA, MetaboLights databases
+2. Publication plan
+    - Workflow of methods
+    - Check if there are papers on metagenomics + metabolomics
+    - Bioconductor "workflow paper" working group searching journal
+    - Benchmarking paper on statistical methods?
+    - Other projects overlapping, can benefit
+3. Next steps
+    - mia, metagenomics integration sub-channel
+    - In the future: Working group?
+    - Check if there are workflow papers available?
+        - Google docs sheet
+    - What data is available? (Try to find human data)
+        - Google docs sheet
+    - Publication and implementation plan ideas?
+    - Who have time to do that?
+        - Invite people outside Bioconductor?
