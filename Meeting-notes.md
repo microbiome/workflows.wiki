@@ -1,6 +1,6 @@
 # Meeting 30.9.2025, 12.00-13.00 (UTC)
 
-Present: Tuomas, Johannes, Philippine, Edoardo
+Present: Tuomas, Johannes, Philippine, Edoardo, Vilhelm
 
 ## Agenda
 
