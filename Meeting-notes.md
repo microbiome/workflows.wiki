@@ -19,6 +19,12 @@ Present: Tuomas, Philippine, Vilhelm, Eliana, Leo
    - Check other publications
    - The date of the next meeting will be decided later
 
+We discussed mainly what our approach can be / what unique or novel we can do. We did not find clear answer for that. 
+
+Bioconductor workflow from raw files to result could be very useful, but it lacks the unique aspect that we need (it might not be publishable). On the other hand, there are some papers that have already done benchmarking on metabolomics+metagenomics integration.
+
+For the next meeting, we should more carefully screen the related publications, and determine the unique angle that we could have. It could be: combining workflow and benchmark, focusing on specific disease or topic or solving limitations described in previous literature...
+
 # Meeting 30.9.2025, 12.00-13.00 (UTC)
 
 Present: Tuomas, Johannes, Philippine, Vilhelm, Eliana
