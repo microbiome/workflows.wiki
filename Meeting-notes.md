@@ -9,6 +9,7 @@ Present: Tuomas, Johannes, Philippine, Vilhelm, Eliana, Leo
 3. Available data
 4. Available human resources
 5. BioFAIR Pathfinder Projects: https://biofair.uk/pathfinder-projects/
+6. Next steps
 
 # Meeting 30.9.2025, 12.00-13.00 (UTC)
 
