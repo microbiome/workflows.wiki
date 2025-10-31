@@ -1,15 +1,22 @@
 # Meeting 31.10.2025, 14.00-15.00 (CET)
 
-Present: Tuomas, Johannes, Philippine, Vilhelm, Eliana, Leo
+Present: Tuomas, Philippine, Vilhelm, Eliana, Leo
 
 ## Agenda
 
 1. Existing literature
 2. What is unique for our project?
+    - Focusing on one disease/topic...?
+    - Check limitations, focus on one aspect: https://www.nature.com/articles/s42003-025-08515-9
+    - Workflow: limitation is the novel thing, can we publish it? What problem it solves?
+    - Workflow: there is no accessible workflow showing how microbiome + metabolome dataset is analysed
 3. Available data
 4. Available human resources
-5. BioFAIR Pathfinder Projects: https://biofair.uk/pathfinder-projects/
+5. BioFAIR Pathfinder Projects: https://biofair.uk/pathfinder-projects/ -> forget, only for UK people
+    - Hackathon (Biohackathon)??
 6. Next steps
+   - Everyone reads the paper: https://www.nature.com/articles/s42003-025-08515-9
+   - Check other publications
 
 # Meeting 30.9.2025, 12.00-13.00 (UTC)
 
