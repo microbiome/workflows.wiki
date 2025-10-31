@@ -1,3 +1,15 @@
+# Meeting 31.10.2025, 14.00-15.00 (CET)
+
+Present: Tuomas, Johannes, Philippine, Vilhelm, Eliana, Leo
+
+## Agenda
+
+1. Existing literature
+2. What is unique for our project?
+3. Available data
+4. Available human resources
+5. BioFAIR Pathfinder Projects: https://biofair.uk/pathfinder-projects/
+
 # Meeting 30.9.2025, 12.00-13.00 (UTC)
 
 Present: Tuomas, Johannes, Philippine, Vilhelm, Eliana
