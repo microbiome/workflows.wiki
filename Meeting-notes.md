@@ -17,6 +17,7 @@ Present: Tuomas, Philippine, Vilhelm, Eliana, Leo
 6. Next steps
    - Everyone reads the paper: https://www.nature.com/articles/s42003-025-08515-9
    - Check other publications
+   - The date of the next meeting will be decided later
 
 # Meeting 30.9.2025, 12.00-13.00 (UTC)
 
