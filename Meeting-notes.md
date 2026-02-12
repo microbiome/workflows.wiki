@@ -11,7 +11,7 @@ Present: Tuomas, Johannes, Philippine, Vilhelm, Eliana, Leo
     - Multi-omics package that includes all these recommended methods?
     - Package is not the first step.
 3. Should we continue or cancel this project?
-    - No.
+    - Continue.
 4. Next steps:
     a. What data?:
         - Metagenomics: https://www.ebi.ac.uk/metagenomics/studies/MGYS00006076
