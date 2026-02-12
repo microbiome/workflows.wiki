@@ -1,13 +1,6 @@
 # Meeting 12.2.2026, 14.00-15.00 (CET)
 
-Present: Tuomas, Philippine, Vilhelm, Eliana, Leo
-
-## Agenda
-1. 
-
-# Meeting 31.10.2025, 14.00-15.00 (CET)
-
-Present: Tuomas, Philippine, Vilhelm, Eliana, Leo
+Present: Tuomas, Johannes, Philippine, Vilhelm, Eliana, Leo
 
 ## Agenda
 1. Previously, we identified that workflow is not enough 
@@ -16,6 +9,11 @@ Present: Tuomas, Philippine, Vilhelm, Eliana, Leo
 3. Workflow could be submitted to JOSE: https://jose.theoj.org/
 4. Should we continue or cancel this project?
 
+# Meeting 31.10.2025, 14.00-15.00 (CET)
+
+Present: Tuomas, Philippine, Vilhelm, Eliana, Leo
+
+## Agenda
 1. Existing literature
 2. What is unique for our project?
     - Focusing on one disease/topic...?
