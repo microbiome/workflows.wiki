@@ -3,28 +3,37 @@
 Present: Tuomas, Johannes, Philippine, Vilhelm, Eliana, Leo
 
 ## Agenda
+
 1. Previously, we identified that workflow is not enough for scientific contribution
    - End-to-end workflow could be nice to have.
    - Pretty valuable for the community
    - Workflow could be submitted to JOSE: https://jose.theoj.org/
+
 2. Paper includes suggestions for methods in different situations: https://www.nature.com/articles/s42003-025-08515-9
-    - Multi-omics package that includes all these recommended methods?
-    - Package is not the first step.
+   - Multi-omics package that includes all these recommended methods?
+   - Package is not the first step.
+
 3. Should we continue or cancel this project?
-    - Continue.
+   - Continue.
+
 4. Next steps:
-    a. What data?:
-        - Metagenomics: https://www.ebi.ac.uk/metagenomics/studies/MGYS00006076
-        - Metabolomics: https://www.ebi.ac.uk/metabolights/editor/MTBLS8100/samples
-        - Do the metadata look good?
-    - Add code of conduct link (Bioconductor) and instruction on how to contribute
-    b. Do the raw data preprocessing separately:
-        - Metabolomics: Johannes, Phili
-        - Metagenomics: Tuomas, Vilhelm, Eliana, Leo
-    c. Combine them to MultiAssayExperiment
-    d. Maybe MultiAssayExperiment package with supported multi-omics tools
-        - Analysis plan
-    e. Maybe article to JOSE?
+   - Add code of conduct link (Bioconductor) and instruction on how to contribute
+
+   a. What data?:
+   - Metagenomics: https://www.ebi.ac.uk/metagenomics/studies/MGYS00006076
+   - Metabolomics: https://www.ebi.ac.uk/metabolights/editor/MTBLS8100/samples
+   - Do the metadata look good?
+
+   b. Do the raw data preprocessing separately:
+   - Metabolomics: Johannes, Phili
+   - Metagenomics: Tuomas, Vilhelm, Eliana, Leo
+
+   c. Combine them to MultiAssayExperiment
+
+   d. Maybe MultiAssayExperiment package with supported multi-omics tools
+   - Analysis plan
+
+   e. Maybe article to JOSE?
 
 # Meeting 31.10.2025, 14.00-15.00 (CET)
 
