@@ -17,12 +17,14 @@ Present: Tuomas, Johannes, Philippine, Vilhelm, Eliana, Leo
         - Metagenomics: https://www.ebi.ac.uk/metagenomics/studies/MGYS00006076
         - Metabolomics: https://www.ebi.ac.uk/metabolights/editor/MTBLS8100/samples
         - Do the metadata look good?
+    - Add code of conduct link (Bioconductor) and instruction on how to contribute
     b. Do the raw data preprocessing separately:
         - Metabolomics: Johannes, Phili
         - Metagenomics: Tuomas, Vilhelm, Eliana, Leo
     c. Combine them to MultiAssayExperiment
     d. Maybe MultiAssayExperiment package with supported multi-omics tools
-
+        - Analysis plan
+    e. Maybe article to JOSE?
 
 # Meeting 31.10.2025, 14.00-15.00 (CET)
 
