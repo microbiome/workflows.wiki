@@ -3,6 +3,8 @@
 Present: Tuomas, Johannes, Philippine, Vilhelm, Eliana, Leo
 
 1. Data
+    - Metagenomics: https://www.ebi.ac.uk/ena/browser/view/PRJEB55607
+    - Metabolomics: https://www.ebi.ac.uk/metabolights/editor/MTBLS8100
 
 2. Publication
 
