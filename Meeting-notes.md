@@ -1,3 +1,15 @@
+# Meeting 15.10.2026, 13.00-14.00 (CET)
+
+Present: Tuomas, Johannes, Philippine, Vilhelm, Eliana, Leo
+
+1. Data
+
+2. Publication
+
+3. This project is part of microbiome working group in Bioconductor
+
+4. Next steps
+
 # Meeting 12.2.2026, 14.00-15.00 (CET)
 
 Present: Tuomas, Johannes, Philippine, Vilhelm, Eliana, Leo
