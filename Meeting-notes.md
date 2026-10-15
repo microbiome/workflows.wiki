@@ -1,16 +1,31 @@
 # Meeting 15.10.2026, 13.00-14.00 (CET)
 
-Present: Tuomas, Johannes, Philippine, Vilhelm, Eliana, Leo
+Present: Tuomas, Johannes, Vilhelm, Leo
 
 1. Data
     - Metagenomics: https://www.ebi.ac.uk/ena/browser/view/PRJEB55607
     - Metabolomics: https://www.ebi.ac.uk/metabolights/editor/MTBLS8100
+    - Leo check from Kati Hanhineva if they have data available (metagenomics + metabolomics)
+    - For educational purpose, we have to use minimal dataset; or we use real dataset and people cannot run it
 
 2. Publication
+    - Metabonaut was published in metabolomics journal (tutorial, educational resources): https://link.springer.com/journal/11306
+    - Nature Reviews Protocols (1st priority)
+    - JOSE is not anymore supported by Bioconductor so that is not suitable anymore
 
 3. This project is part of microbiome working group in Bioconductor
+    - Invite relevant people
 
-4. Next steps
+4. How much upstream processing we should have?
+    - Data integration already is a big contribution
+    - If we cover a lot upstream tasks that is lots of work
+    - We should show the preprocessing, that adds value.
+    - Cite to external resources. In paper, less emphasize. The full workflow can be in the public source code.
+
+5. Next steps
+    - Leo asks data from Kati
+    - When we know the data, next meeting will be scheduled
+    - Tuomas will update the issues and project
 
 # Meeting 12.2.2026, 14.00-15.00 (CET)
 
